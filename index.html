@@ -1,0 +1,173 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Transportes de Pasajeros El Márquez</title>
+  <link rel="stylesheet" href="styles.css" />
+  <meta name="description" content="Rutas México - Estados Unidos | Atención personalizada, descuento para personas con capacidades diferentes, asientos reclinables, baño y aire acondicionado.">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <div class="brand">
+        <div class="logo-mark" aria-hidden="true">EM</div>
+        <div>
+          <h1>Transportes de Pasajeros</h1>
+          <p class="brand-sub">El Márquez</p>
+        </div>
+      </div>
+      <nav class="top-nav" aria-label="Navegación principal">
+        <a href="#rutas">Rutas</a>
+        <a href="#servicios">Servicios</a>
+        <a href="#contacto">Contacto</a>
+      </nav>
+      <a class="btn btn-call" href="tel:+524451143771">Llamar: 445 114 3771</a>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container">
+        <h2>Viaja cómodo y seguro entre <span>México</span> y <span>Estados Unidos</span></h2>
+        <p class="hero-lead">Atención personalizada • Descuento a personas con capacidades diferentes • Baño • Asientos reclinables y muy amplios • Aire acondicionado</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#rutas">Ver rutas y salidas</a>
+          <a class="btn btn-outline" href="tel:+524451143771">Llamar ahora</a>
+          <a class="btn btn-primary" style="background-color:#25D366" href="https://wa.me/524451143771?text=Hola,%20quiero%20informes%20para%20viajar" target="_blank">Reservar por WhatsApp</a>
+        </div>
+      </div>
+    </section>
+
+    <section id="rutas" class="rutas container">
+      <h3>Salidas desde Estados Unidos</h3>
+      <div class="grid">
+        <ul>
+          <li>Austin, TX</li>
+          <li>Dallas, TX</li>
+          <li>Denton, TX</li>
+          <li>Fort Worth, TX</li>
+          <li>Gelenesville, TX</li>
+          <li>Georgetown, TX</li>
+          <li>San Antonio, TX</li>
+        </ul>
+        <ul>
+          <li>San Marcos, TX</li>
+          <li>Tempo, TX</li>
+          <li>Tyler, TX</li>
+          <li>Waco, TX</li>
+          <li>Wichita Falls, TX</li>
+          <li>Hillsboro, TX</li>
+          <li>Kilgore, TX</li>
+        </ul>
+        <ul>
+          <li>Oklahoma City, OK</li>
+          <li>Round Rock, TX</li>
+        </ul>
+      </div>
+
+      <h3>Salidas desde México</h3>
+      <div class="grid grid-mx">
+        <ul>
+          <li>Penjamo</li>
+          <li>San Francisco del Rincón</li>
+          <li>San Pedro de los Naranjos</li>
+          <li>Silao</li>
+          <li>Salamanca</li>
+          <li>Salvatierra</li>
+          <li>San Diego de la Unión</li>
+        </ul>
+        <ul>
+          <li>Acámbaro</li>
+          <li>Abasolo</li>
+          <li>Apaseo el Alto</li>
+          <li>Apaseo el Grande</li>
+          <li>Cañada de Caracheo</li>
+          <li>Celaya</li>
+          <li>Comonfort</li>
+        </ul>
+        <ul>
+          <li>Valle de Santiago</li>
+          <li>San Felipe</li>
+          <li>San Miguel de Allende</li>
+          <li>Santa María del Río</li>
+          <li>Santa Ana Pacueco</li>
+          <li>Santiago Capitiro</li>
+          <li>Uriangato</li>
+        </ul>
+        <ul>
+          <li>Cortázar</li>
+          <li>Dolores Hidalgo</li>
+          <li>Irapuato</li>
+          <li>Juventino Rosas</li>
+          <li>León</li>
+          <li>Maravatío</li>
+          <li>León</li>
+        </ul>
+      </div>
+    </section>
+
+    <section id="servicios" class="services container">
+      <h3>Nuestros Servicios</h3>
+      <div class="cards">
+        <article class="card">
+          <h4>Atención personalizada</h4>
+          <p>Personal capacitado para ayudarte en todo el proceso de tu viaje.</p>
+        </article>
+        <article class="card">
+          <h4>Descuento especial</h4>
+          <p>Ofrecemos descuento a personas con capacidades diferentes. Contáctanos para detalles.</p>
+        </article>
+        <article class="card">
+          <h4>Comodidad a bordo</h4>
+          <p>Asientos reclinables muy amplios, baño a bordo y aire acondicionado para viajes tranquilos.</p>
+        </article>
+      </div>
+    </section>
+
+    <section id="contacto" class="contact container">
+      <h3>Contacto</h3>
+      <p>Teléfono: <a href="tel:+524451143771">445 114 3771</a></p>
+      <p>¿Tienes preguntas o quieres reservar? Llámanos o usa el botón flotante.</p>
+
+      <form id="contactForm" onsubmit="handleForm(event)">
+        <label>
+          Nombre
+          <input type="text" name="name" required />
+        </label>
+        <label>
+          Origen
+          <input type="text" name="origin" placeholder="Ciudad de salida" required />
+        </label>
+        <label>
+          Destino
+          <input type="text" name="destination" placeholder="Ciudad destino" required />
+        </label>
+        <label>
+          Teléfono
+          <input type="tel" name="phone" placeholder="Teléfono" required />
+        </label>
+        <button class="btn btn-primary" type="submit">Enviar solicitud</button>
+      </form>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>© <span id="year"></span> Transportes de Pasajeros El Márquez — Tel: <a href="tel:+524451143771">445 114 3771</a></p>
+      <p class="small">Atención personalizada • Descuento a personas con capacidades diferentes • Baño • Asientos reclinables • Aire acondicionado</p>
+    </div>
+  </footer>
+
+  <a class="floating-call" href="tel:+524451143771" aria-label="Llamar 445 114 3771">
+    <svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path fill="currentColor" d="M6.62 10.79a15.05 15.05 0 006.59 6.59l2.2-2.2a1 1 0 01.95-.27c1.05.27 2.18.41 3.34.41a1 1 0 011 1v3.5a1 1 0 01-1 1c-9.39 0-17-7.61-17-17a1 1 0 011-1H6.5a1 1 0 011 1c0 1.16.14 2.29.41 3.34a1 1 0 01-.27.95l-2.02 2.2z"/></svg>
+  </a>
+
+  <script src="script.js"></script>
+
+  <a class="floating-whatsapp" href="https://wa.me/524451143771?text=Hola,%20quiero%20informes%20para%20viajar" target="_blank" aria-label="WhatsApp 445 114 3771">
+    <svg viewBox="0 0 32 32" width="22" height="22" aria-hidden="true"><path fill="currentColor" d="M16 .3C7.2.3.1 7.5.1 16.3c0 2.9.8 5.6 2.2 8l-2.3 8 8.3-2.2c2.3 1.2 5 1.9 7.7 1.9 8.8 0 16-7.1 16-16 0-8.8-7.2-16-16-16zm0 29.2c-2.5 0-5-.7-7.1-1.9l-.5-.3-4.9 1.3 1.3-4.8-.3-.5c-1.3-2.1-2-4.6-2-7.1 0-7.6 6.2-13.8 13.8-13.8 7.6 0 13.8 6.2 13.8 13.8 0 7.6-6.2 13.8-13.8 13.8zm7.6-10.4c-.4-.2-2.1-1-2.4-1.2-.3-.1-.6-.2-.9.2-.3.4-1 1.2-1.2 1.5-.2.2-.5.3-.9.1-2.5-1-4.2-3.5-4.4-3.7-.3-.4-.1-.6.1-.8.2-.2.4-.5.6-.7.2-.2.3-.5.5-.8.2-.3.1-.6 0-.8-.1-.2-.9-2.1-1.2-2.9-.3-.7-.6-.6-.9-.6h-.8c-.3 0-.8.1-1.2.5-.4.4-1.6 1.5-1.6 3.7 0 2.2 1.6 4.3 1.8 4.6.2.2 3.1 4.9 7.5 6.6 1 .4 1.8.6 2.5.8 1 .2 1.9.2 2.6.2.8-.1 2.5-1 2.8-1.9.3-.9.3-1.7.2-1.9-.2-.2-.4-.3-.8-.5z"/></svg>
+  </a>
+
+</body>
+</html>
